@@ -1,0 +1,27 @@
+# Secrets & Environment Variables (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+*.env
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python Cache & Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db

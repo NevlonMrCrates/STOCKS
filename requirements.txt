@@ -1,0 +1,15 @@
+google-genai>=2.20.0
+yfinance>=1.5.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+streamlit>=1.54.0
+plotly>=5.0.0
+feedparser>=6.0.0
+textblob>=0.17.0
+python-dotenv>=1.0.0
+colorama>=0.4.6
+rich>=13.0.0
+schedule>=1.2.0
+requests>=2.31.0
+gnews>=0.3.0
